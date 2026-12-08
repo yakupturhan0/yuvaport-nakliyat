@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Evden Eve Taşımacılık Rehberi | Yuvaport</title>
+  <meta name="description" content="Araç kapasiteleri, taşıma aşamaları ve ücretsiz ekspertiz talebi: evden eve taşınmadan önce bilmeniz gereken her şey.">
+  <meta name="author" content="Yakup Turhan">
+  <meta name="theme-color" content="#1b2231">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&amp;display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/theme.js"></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#icerik">İçeriğe geç</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Yuvaport ana sayfa">
+        <svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true" focusable="false">
+          <rect x="5" y="18" width="38" height="26" rx="4" fill="#b98a52" stroke="currentColor" stroke-width="3"/>
+          <path d="M3 20 24 5l21 15" fill="none" stroke="#f2622e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M18 18v10h12V18" fill="#e7d2b2" stroke="currentColor" stroke-width="3"/>
+        </svg>
+        <span class="brand-text">
+          <span class="brand-name">Yuva<b>port</b></span>
+          <span class="brand-tag">Evden eve bilgi merkezi</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" id="site-nav" aria-label="Ana menü">
+        <ul>
+          <li><a href="index.html" aria-current="page">Ana Sayfa</a></li>
+          <li><a href="araclar.html">Araçlar ve Kapasite</a></li>
+          <li><a href="asamalar.html">Taşıma Aşamaları</a></li>
+          <li><a href="sss.html">SSS ve İletişim</a></li>
+          <li><a class="nav-cta" href="ekspertiz.html">Ekspertiz Talebi</a></li>
+        </ul>
+      </nav>
+
+      <button class="icon-btn theme-toggle" type="button" aria-pressed="false" aria-label="Koyu temayı aç">
+        <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+      <button class="icon-btn nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menüyü aç">
+        <span class="nav-toggle-bars"></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="icerik" tabindex="-1">
+    <section class="hero" aria-labelledby="hero-baslik">
+      <div class="container hero-grid">
+        <div class="reveal">
+          <p class="label">Koli #01 · Bilgilendirme</p>
+          <h1 id="hero-baslik">Eşyalarınız yola çıkmadan önce <em>her şeyi</em> bilin.</h1>
+          <p class="lead">Yuvaport; araç kapasitelerini, taşınma gününün aşamalarını ve ekspertizin neden şart olduğunu tek yerde anlatır. Eşyalarınızı sayın, size yetecek aracı görün, ücretsiz ekspertiz talebinizi oluşturun.</p>
+          <div class="btn-row">
+            <a class="btn btn--primary" href="ekspertiz.html">Ekspertiz talebi oluştur <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            <a class="btn" href="araclar.html#hesaplayici">Hangi araç bana yeter?</a>
+          </div>
+          <ul class="hero-points">
+            <li>5 araç tipi karşılaştırması</li>
+            <li>7 adımlık taşıma süreci</li>
+            <li>Canlı hacim hesaplayıcı</li>
+          </ul>
+        </div>
+        <figure class="hero-figure reveal">
+          <svg class="scene" viewBox="0 0 560 400" role="img" aria-labelledby="sahne-baslik">
+            <title id="sahne-baslik">Üzerinde kolilerle yeni eve doğru giden turuncu bir taşıma kamyonu</title>
+            <rect class="sky" width="560" height="400"/>
+            <circle class="sun" cx="470" cy="78" r="34"/>
+            <g class="cloud"><ellipse cx="420" cy="70" rx="40" ry="14"/><ellipse cx="445" cy="60" rx="24" ry="14"/></g>
+            <g class="cloud cloud--slow"><ellipse cx="300" cy="110" rx="34" ry="11"/><ellipse cx="318" cy="102" rx="20" ry="11"/></g>
+            <path class="hill" d="M0 280 Q120 200 240 262 T560 240 V310 H0Z"/>
+            <g>
+              <rect class="house" x="438" y="206" width="84" height="70" rx="4"/>
+              <path class="roof" d="M428 212 480 170l52 42Z"/>
+              <rect class="box" x="466" y="236" width="26" height="40"/>
+              <circle class="pin" cx="480" cy="150" r="9"/>
+              <text class="scene-text" x="455" y="138">YENİ EV</text>
+            </g>
+            <rect class="road" y="300" width="560" height="100"/>
+            <line class="road-line" x1="0" y1="350" x2="560" y2="350"/>
+            <g class="truck">
+              <g transform="translate(70 162)">
+                <rect class="box" x="26" y="-30" width="44" height="34" rx="2"/>
+                <rect class="box-tape" x="44" y="-30" width="8" height="34"/>
+                <rect class="box" x="78" y="-22" width="36" height="26" rx="2"/>
+                <rect class="box-tape" x="93" y="-22" width="6" height="26"/>
+                <rect class="truck-box" x="0" y="4" width="220" height="112" rx="8"/>
+                <text class="scene-text" x="28" y="56">YUVAPORT</text>
+                <text class="scene-text" x="28" y="80">EVDEN EVE · 45 m³</text>
+                <path class="truck-body outline" d="M222 44h58l44 42v30H222Z"/>
+                <path class="truck-cab-glass" d="M236 56h40l28 28h-68Z"/>
+                <rect class="road" x="-4" y="114" width="330" height="12" rx="4"/>
+                <g class="wheel-spin">
+                  <circle class="wheel" cx="62" cy="132" r="24"/>
+                  <circle class="wheel-hub" cx="62" cy="132" r="9"/>
+                  <rect class="wheel-hub" x="59" y="112" width="6" height="40"/>
+                </g>
+                <g class="wheel-spin">
+                  <circle class="wheel" cx="262" cy="132" r="24"/>
+                  <circle class="wheel-hub" cx="262" cy="132" r="9"/>
+                  <rect class="wheel-hub" x="259" y="112" width="6" height="40"/>
+                </g>
+              </g>
+            </g>
+          </svg>
+          <figcaption>Şekil 1. Doğru araç, eşyanın hacmine göre seçilir.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="container" aria-label="Sitedeki bilgiler, sayılarla">
+      <ul class="stats reveal-group">
+        <li class="reveal"><span class="stat-value" data-count="5">5</span><span class="stat-label">araç tipinin kapasitesi</span></li>
+        <li class="reveal"><span class="stat-value" data-count="7">7</span><span class="stat-label">taşıma aşaması</span></li>
+        <li class="reveal"><span class="stat-value" data-count="12">12</span><span class="stat-label">eşya kalemli hesaplayıcı</span></li>
+        <li class="reveal"><span class="stat-value" data-count="81">81</span><span class="stat-label">il için ekspertiz formu</span></li>
+      </ul>
+    </section>
+
+    <div class="tape" aria-hidden="true">
+      <ul class="tape-track">
+            <li>Ekspertiz</li>
+            <li>Paketleme</li>
+            <li>Demontaj</li>
+            <li>Mobil asansör</li>
+            <li>Sigortalı taşıma</li>
+            <li>Depolama</li>
+            <li>Montaj</li>
+            <li>Teslim tutanağı</li>
+            <li>Ekspertiz</li>
+            <li>Paketleme</li>
+            <li>Demontaj</li>
+            <li>Mobil asansör</li>
+            <li>Sigortalı taşıma</li>
+            <li>Depolama</li>
+            <li>Montaj</li>
+            <li>Teslim tutanağı</li>
+      </ul>
+    </div>
+
+    <section class="section" aria-labelledby="neden-baslik">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="label">Koli #02 · Neden önce bilgi?</p>
+          <h2 id="neden-baslik">Sürprizsiz bir taşınmanın üç anahtarı</h2>
+          <p class="lead">Taşınma şikâyetlerinin çoğu aynı üç yerden çıkar: yanlış araç, belirsiz süreç ve sözlü teklif. Bu site üçünü de çözmek için hazırlandı.</p>
+        </header>
+        <div class="card-grid reveal-group">
+          <article class="card reveal">
+            <span class="card-icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2 6h12v10H2zM14 10h4l4 4v2h-8z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="6" cy="18" r="2" fill="currentColor"/><circle cx="17" cy="18" r="2" fill="currentColor"/></svg></span>
+            <h3>Doğru araç, doğru fiyat</h3>
+            <p>Küçük araç iki sefer demektir, büyük araç ise boşuna ödenen para. Kasa ölçüsünü ve hacmi bilmek pazarlıkta elinizi güçlendirir.</p>
+            <a class="card-link" href="araclar.html">Araç kapasite tablosu →</a>
+          </article>
+          <article class="card reveal">
+            <span class="card-icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 6h3M4 12h3M4 18h3M10 6h10M10 12h10M10 18h10" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span>
+            <h3>Aşamaları bilen hazırlıklı olur</h3>
+            <p>Paketleme ne zaman başlar, demontajı kim yapar, teslim tutanağı neden imzalanır? Yedi aşamayı sırasıyla öğrenin.</p>
+            <a class="card-link" href="asamalar.html">Taşıma aşamaları →</a>
+          </article>
+          <article class="card reveal">
+            <span class="card-icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 3h9l4 4v14H6z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M9 12l2 2 4-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            <h3>Ekspertiz, yazılı teklifin temelidir</h3>
+            <p>Uzman evi görmeden verilen fiyat tahmindir. Ekspertiz; hacmi, katı, asansörü ve sokak erişimini kayda geçirir.</p>
+            <a class="card-link" href="ekspertiz.html">Ekspertiz talep formu →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tint" aria-labelledby="adim-baslik">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="label">Koli #03 · Kısaca süreç</p>
+          <h2 id="adim-baslik">Dört adımda taşınma</h2>
+        </header>
+        <ol class="steps reveal-group">
+          <li class="reveal">
+            <h3>Eşyanı say</h3>
+            <p>Hesaplayıcıda eşyalarınızı girin; toplam hacmi ve uygun aracı anında görün.</p>
+          </li>
+          <li class="reveal">
+            <h3>Ekspertiz iste</h3>
+            <p>Formu doldurun; uzman yerinde ya da görüntülü görüşmeyle evi incelesin.</p>
+          </li>
+          <li class="reveal">
+            <h3>Yazılı teklif al</h3>
+            <p>Fiyat, tarih ve sigorta kapsamı sözleşmeye yazılı olarak geçsin.</p>
+          </li>
+          <li class="reveal">
+            <h3>Teslim tutanağını imzala</h3>
+            <p>Montaj bittikten sonra eşyaları kontrol edin, tutanakla teslim alın.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="bilgi-baslik">
+      <div class="container split">
+        <div class="reveal">
+          <p class="label">Koli #04 · Hazırlık</p>
+          <h2 id="bilgi-baslik">Ekspertizden önce elinizde olsun</h2>
+          <ul class="feature-list">
+            <li><span><strong>Kat ve asansör bilgisi</strong> Asansör ölçüsü küçükse mobil asansör gerekebilir.</span></li>
+            <li><span><strong>Bina önü erişimi</strong> Kamyonun park edebileceği yer olup olmadığını öğrenin.</span></li>
+            <li><span><strong>Özel eşyalar</strong> Piyano, akvaryum, antika gibi eşyaları ayrıca belirtin.</span></li>
+            <li><span><strong>Esnek tarih aralığı</strong> Ay sonları ve hafta sonları en yoğun günlerdir.</span></li>
+          </ul>
+        </div>
+        <aside class="tip reveal" aria-labelledby="ipucu-baslik">
+          <span class="tip-icon" aria-hidden="true">📦</span>
+          <div>
+            <h2 id="ipucu-baslik">Biliyor muydunuz?</h2>
+            <p>1 metreküp, yaklaşık <strong>12 standart koliye</strong> (50 × 40 × 40 cm) eşittir. Ortalama bir 2+1 ev 20–25 m³ eşya çıkarır; bu da bir orta boy kamyonu doldurur.</p>
+            <p><a href="araclar.html#hesaplayici">Kendi evinizi hesaplayın →</a></p>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="container" aria-labelledby="cta-baslik">
+      <div class="cta-band reveal">
+        <div>
+          <h2 id="cta-baslik">Taşınma tarihiniz belli mi?</h2>
+          <p>Ekspertiz talebinizi iki dakikada oluşturun, talep numaranızı hemen alın.</p>
+        </div>
+        <a class="btn btn--primary" href="ekspertiz.html">Talep oluştur <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <section aria-labelledby="footer-hakkinda">
+          <p class="footer-brand">Yuva<b>port</b></p>
+          <h2 id="footer-hakkinda" class="visually-hidden">Site hakkında</h2>
+          <p>Taşınmadan önce doğru aracı, doğru aşamaları ve doğru soruları öğrenin. Yuvaport bir bilgilendirme sitesidir; gerçek bir nakliyat firması değildir.</p>
+        </section>
+
+        <nav aria-labelledby="footer-sayfalar">
+          <h2 id="footer-sayfalar">Sayfalar</h2>
+          <ul>
+            <li><a href="index.html">Ana Sayfa</a></li>
+            <li><a href="araclar.html">Araçlar ve Kapasite</a></li>
+            <li><a href="asamalar.html">Taşıma Aşamaları</a></li>
+            <li><a href="ekspertiz.html">Ekspertiz Talebi</a></li>
+            <li><a href="sss.html">SSS ve İletişim</a></li>
+          </ul>
+        </nav>
+
+        <section aria-labelledby="footer-iletisim">
+          <h2 id="footer-iletisim">İletişim</h2>
+          <address>
+            Yuvaport Bilgi Masası (kurgusal)<br>
+            Örnek Mahallesi, Taşıma Sokak No: 1<br>
+            Türkiye<br>
+            <a href="mailto:bilgi@yuvaport.example">bilgi@yuvaport.example</a>
+          </address>
+        </section>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <time datetime="2026">2026</time> Yuvaport · Web Tasarımı dersi projesi · Hazırlayan: Yakup Turhan</p>
+        <p><a href="#icerik">Sayfanın başına dön ↑</a></p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
