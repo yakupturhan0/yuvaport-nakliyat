@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SSS ve İletişim | Yuvaport</title>
+  <meta name="description" content="Evden eve taşımacılıkla ilgili sık sorulan sorular ve iletişim bilgileri.">
+  <meta name="author" content="Yakup Turhan">
+  <meta name="theme-color" content="#1b2231">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&amp;display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/theme.js"></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/sss.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#icerik">İçeriğe geç</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Yuvaport ana sayfa">
+        <svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true" focusable="false">
+          <rect x="5" y="18" width="38" height="26" rx="4" fill="#b98a52" stroke="currentColor" stroke-width="3"/>
+          <path d="M3 20 24 5l21 15" fill="none" stroke="#f2622e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M18 18v10h12V18" fill="#e7d2b2" stroke="currentColor" stroke-width="3"/>
+        </svg>
+        <span class="brand-text">
+          <span class="brand-name">Yuva<b>port</b></span>
+          <span class="brand-tag">Evden eve bilgi merkezi</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" id="site-nav" aria-label="Ana menü">
+        <ul>
+          <li><a href="index.html">Ana Sayfa</a></li>
+          <li><a href="araclar.html">Araçlar ve Kapasite</a></li>
+          <li><a href="asamalar.html">Taşıma Aşamaları</a></li>
+          <li><a href="sss.html" aria-current="page">SSS ve İletişim</a></li>
+          <li><a class="nav-cta" href="ekspertiz.html">Ekspertiz Talebi</a></li>
+        </ul>
+      </nav>
+
+      <button class="icon-btn theme-toggle" type="button" aria-pressed="false" aria-label="Koyu temayı aç">
+        <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+      <button class="icon-btn nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menüyü aç">
+        <span class="nav-toggle-bars"></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="icerik" tabindex="-1">
+    <section class="page-hero" aria-labelledby="sayfa-baslik">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Konum">
+          <ol>
+            <li><a href="index.html">Ana Sayfa</a></li>
+            <li><span aria-current="page">SSS ve İletişim</span></li>
+          </ol>
+        </nav>
+        <p class="label">Koli #05 · Sorular</p>
+        <h1 id="sayfa-baslik">Sıkça sorulan sorular</h1>
+        <p class="lead">Taşınmadan önce en çok merak edilenler. Aradığınızı bulamazsanız aşağıdaki iletişim bilgilerini kullanın.</p>
+      </div>
+    </section>
+
+    <div class="container split">
+      <section aria-labelledby="sss-baslik">
+        <h2 id="sss-baslik" class="visually-hidden">Sorular ve cevaplar</h2>
+        <div class="faq-search no-print" hidden id="sss-arama-kutu">
+          <label for="sss-arama">Sorularda ara</label>
+          <input id="sss-arama" type="search" placeholder="örneğin: sigorta, asansör" autocomplete="off" aria-describedby="sss-sonuc">
+          <span class="hint" id="sss-sonuc" aria-live="polite"></span>
+        </div>
+        <div class="faq" id="sss-liste">
+          <details>
+            <summary>Ekspertiz ücretli mi?</summary>
+            <div class="faq-body">
+              <p>Bu sitede anlatılan modelde ekspertiz ücretsizdir. Ekspertiz, doğru teklif verebilmenin ön koşuludur; evi görmeden verilen fiyat yalnızca tahmindir.</p>
+            </div>
+          </details>
+          <details>
+            <summary>Taşıma fiyatını neler belirler?</summary>
+            <div class="faq-body">
+              <p>Eşya hacmi, iki adres arasındaki mesafe, kat ve asansör durumu, mobil asansör ihtiyacı, istenen ek hizmetler (paketleme, montaj, depolama) ve tarih. Ay sonları ile hafta sonları en yoğun günlerdir.</p>
+            </div>
+          </details>
+          <details>
+            <summary>Mobil asansör ne zaman gerekir?</summary>
+            <div class="faq-body">
+              <p>Binada asansör yoksa, asansör büyük eşyaya küçük geliyorsa ya da merdiven dar ve dönemeçliyse. Genellikle 3. kat ve üzeri için önerilir.</p>
+            </div>
+          </details>
+          <details>
+            <summary>Eşyalarım sigortalı mı?</summary>
+            <div class="faq-body">
+              <p>Sigorta, firmaya ve sözleşmeye göre değişir. Nakliyat sigortasının kapsamını ve hasar durumunda nasıl işleyeceğini sözleşmeye yazılı olarak ekletin.</p>
+            </div>
+          </details>
+          <details>
+            <summary>Ne kadar önceden randevu almalıyım?</summary>
+            <div class="faq-body">
+              <p>Normal dönemlerde 2–3 hafta önce yeterlidir. Yaz ayları, okul tatilleri ve ay sonları için 4 hafta önceden planlamanız önerilir.</p>
+            </div>
+          </details>
+          <details>
+            <summary>Hangi eşyaları kendim taşımalıyım?</summary>
+            <div class="faq-body">
+              <p>Takı, nakit, kimlik ve tapu gibi belgeler, ilaçlar, bilgisayarınız ve evcil hayvanlarınız yanınızda olmalıdır.</p>
+            </div>
+          </details>
+          <details>
+            <summary>Beyaz eşyalar nasıl hazırlanır?</summary>
+            <div class="faq-body">
+              <p>Buzdolabı taşınmadan 24 saat önce kapatılır ve kurulanır. Çamaşır makinesinin tamburu, üreticinin verdiği nakliye cıvatalarıyla sabitlenir.</p>
+            </div>
+          </details>
+          <details>
+            <summary>Teslimde hasar fark edersem ne yapmalıyım?</summary>
+            <div class="faq-body">
+              <p>Hasarı fotoğraflayın ve imzalamadan önce teslim tutanağına yazdırın. Tutanağa geçmeyen hasarı sonradan kanıtlamak zordur.</p>
+            </div>
+          </details>
+        </div>
+      </section>
+
+      <aside class="contact-card tip reveal" aria-labelledby="iletisim-baslik">
+        <span class="tip-icon" aria-hidden="true">✉</span>
+        <div>
+          <h2 id="iletisim-baslik">İletişim</h2>
+          <address>
+            <strong>Yuvaport Bilgi Masası</strong> (kurgusal)<br>
+            Örnek Mahallesi, Taşıma Sokak No: 1<br>
+            Türkiye
+          </address>
+          <ul>
+            <li>E-posta: <a href="mailto:bilgi@yuvaport.example">bilgi@yuvaport.example</a></li>
+            <li>Çalışma saatleri: Hafta içi <time datetime="09:00">09:00</time>–<time datetime="18:00">18:00</time></li>
+            <li>Ekspertiz için: <a href="ekspertiz.html">talep formu</a></li>
+          </ul>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <section aria-labelledby="footer-hakkinda">
+          <p class="footer-brand">Yuva<b>port</b></p>
+          <h2 id="footer-hakkinda" class="visually-hidden">Site hakkında</h2>
+          <p>Taşınmadan önce doğru aracı, doğru aşamaları ve doğru soruları öğrenin. Yuvaport bir bilgilendirme sitesidir; gerçek bir nakliyat firması değildir.</p>
+        </section>
+
+        <nav aria-labelledby="footer-sayfalar">
+          <h2 id="footer-sayfalar">Sayfalar</h2>
+          <ul>
+            <li><a href="index.html">Ana Sayfa</a></li>
+            <li><a href="araclar.html">Araçlar ve Kapasite</a></li>
+            <li><a href="asamalar.html">Taşıma Aşamaları</a></li>
+            <li><a href="ekspertiz.html">Ekspertiz Talebi</a></li>
+            <li><a href="sss.html">SSS ve İletişim</a></li>
+          </ul>
+        </nav>
+
+        <section aria-labelledby="footer-iletisim">
+          <h2 id="footer-iletisim">İletişim</h2>
+          <address>
+            Yuvaport Bilgi Masası (kurgusal)<br>
+            Örnek Mahallesi, Taşıma Sokak No: 1<br>
+            Türkiye<br>
+            <a href="mailto:bilgi@yuvaport.example">bilgi@yuvaport.example</a>
+          </address>
+        </section>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <time datetime="2026">2026</time> Yuvaport · Web Tasarımı dersi projesi · Hazırlayan: Yakup Turhan</p>
+        <p><a href="#icerik">Sayfanın başına dön ↑</a></p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
