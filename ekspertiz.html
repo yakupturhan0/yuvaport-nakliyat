@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ekspertiz Talebi | Yuvaport</title>
+  <meta name="description" content="Ücretsiz ekspertiz talep formu: taşınma bilgilerinizi girin, talep numaranızı hemen alın.">
+  <meta name="author" content="Yakup Turhan">
+  <meta name="theme-color" content="#1b2231">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&amp;display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/theme.js"></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/ekspertiz-formu.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#icerik">İçeriğe geç</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Yuvaport ana sayfa">
+        <svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true" focusable="false">
+          <rect x="5" y="18" width="38" height="26" rx="4" fill="#b98a52" stroke="currentColor" stroke-width="3"/>
+          <path d="M3 20 24 5l21 15" fill="none" stroke="#f2622e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M18 18v10h12V18" fill="#e7d2b2" stroke="currentColor" stroke-width="3"/>
+        </svg>
+        <span class="brand-text">
+          <span class="brand-name">Yuva<b>port</b></span>
+          <span class="brand-tag">Evden eve bilgi merkezi</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" id="site-nav" aria-label="Ana menü">
+        <ul>
+          <li><a href="index.html">Ana Sayfa</a></li>
+          <li><a href="araclar.html">Araçlar ve Kapasite</a></li>
+          <li><a href="asamalar.html">Taşıma Aşamaları</a></li>
+          <li><a href="sss.html">SSS ve İletişim</a></li>
+          <li><a class="nav-cta" href="ekspertiz.html" aria-current="page">Ekspertiz Talebi</a></li>
+        </ul>
+      </nav>
+
+      <button class="icon-btn theme-toggle" type="button" aria-pressed="false" aria-label="Koyu temayı aç">
+        <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+      <button class="icon-btn nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menüyü aç">
+        <span class="nav-toggle-bars"></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="icerik" tabindex="-1">
+    <section class="page-hero" aria-labelledby="sayfa-baslik">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Konum">
+          <ol>
+            <li><a href="index.html">Ana Sayfa</a></li>
+            <li><span aria-current="page">Ekspertiz Talebi</span></li>
+          </ol>
+        </nav>
+        <p class="label">Koli #04 · Talep formu</p>
+        <h1 id="sayfa-baslik">Ücretsiz ekspertiz talebi</h1>
+        <p class="lead">Formu doldurun; uzmanın evinizi yerinde ya da görüntülü görüşmeyle incelemesi için talebiniz oluşturulsun. Yıldızlı (<span class="req">*</span>) alanlar zorunludur.</p>
+      </div>
+    </section>
+
+    <div class="container form-layout">
+      <div>
+        <p class="notice" id="hesap-bilgi" hidden></p>
+        <p class="notice no-js-only">Tarayıcınızda JavaScript kapalı. Alanlar yine tarayıcı tarafından doğrulanır, ancak talep numarası ve onay ekranı için JavaScript gerekir.</p>
+
+        <div class="error-summary" id="hata-ozeti" role="alert" tabindex="-1" hidden>
+          <h2>Formda düzeltilmesi gereken alanlar var</h2>
+          <ul id="hata-listesi"></ul>
+        </div>
+
+        <form class="form-card" id="ekspertiz-formu" action="#" method="post" autocomplete="on">
+          <fieldset>
+            <legend><span class="step-no">1</span> İletişim bilgileri</legend>
+            <div class="field-grid">
+              <div class="field field--full">
+                <label for="adsoyad">Ad soyad <span class="req" aria-hidden="true">*</span></label>
+                <input id="adsoyad" name="adsoyad" type="text" required minlength="5" maxlength="60" autocomplete="name"
+                       pattern="[A-Za-zÇĞİÖŞÜçğıöşüÂâÎîÛû' ]+" aria-describedby="adsoyad-hata">
+                <p class="field-error" id="adsoyad-hata"></p>
+              </div>
+              <div class="field">
+                <label for="telefon">Cep telefonu <span class="req" aria-hidden="true">*</span></label>
+                <input id="telefon" name="telefon" type="tel" required autocomplete="tel" inputmode="tel"
+                       placeholder="05XX XXX XX XX" pattern="0?5[0-9]{2} ?[0-9]{3} ?[0-9]{2} ?[0-9]{2}" aria-describedby="telefon-ipucu telefon-hata">
+                <span class="hint" id="telefon-ipucu">05 ile başlayan 11 haneli numara</span>
+                <p class="field-error" id="telefon-hata"></p>
+              </div>
+              <div class="field">
+                <label for="eposta">E-posta <span class="req" aria-hidden="true">*</span></label>
+                <input id="eposta" name="eposta" type="email" required autocomplete="email" maxlength="80"
+                       placeholder="ornek@alanadi.com" aria-describedby="eposta-hata">
+                <p class="field-error" id="eposta-hata"></p>
+              </div>
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend><span class="step-no">2</span> Taşınma bilgileri</legend>
+            <div class="field-grid">
+              <div class="field">
+                <label for="nereden">Nereden (il) <span class="req" aria-hidden="true">*</span></label>
+                <select id="nereden" name="nereden" required aria-describedby="nereden-hata">
+                  <option value="">İl seçin</option>
+                    <option>Adana</option>
+                    <option>Adıyaman</option>
+                    <option>Afyonkarahisar</option>
+                    <option>Ağrı</option>
+                    <option>Aksaray</option>
+                    <option>Amasya</option>
+                    <option>Ankara</option>
+                    <option>Antalya</option>
+                    <option>Ardahan</option>
+                    <option>Artvin</option>
+                    <option>Aydın</option>
+                    <option>Balıkesir</option>
+                    <option>Bartın</option>
+                    <option>Batman</option>
+                    <option>Bayburt</option>
+                    <option>Bilecik</option>
+                    <option>Bingöl</option>
+                    <option>Bitlis</option>
+                    <option>Bolu</option>
+                    <option>Burdur</option>
+                    <option>Bursa</option>
+                    <option>Çanakkale</option>
+                    <option>Çankırı</option>
+                    <option>Çorum</option>
+                    <option>Denizli</option>
+                    <option>Diyarbakır</option>
+                    <option>Düzce</option>
+                    <option>Edirne</option>
+                    <option>Elazığ</option>
+                    <option>Erzincan</option>
+                    <option>Erzurum</option>
+                    <option>Eskişehir</option>
+                    <option>Gaziantep</option>
+                    <option>Giresun</option>
+                    <option>Gümüşhane</option>
+                    <option>Hakkari</option>
+                    <option>Hatay</option>
+                    <option>Iğdır</option>
+                    <option>Isparta</option>
+                    <option>İstanbul</option>
+                    <option>İzmir</option>
+                    <option>Kahramanmaraş</option>
+                    <option>Karabük</option>
+                    <option>Karaman</option>
+                    <option>Kars</option>
+                    <option>Kastamonu</option>
+                    <option>Kayseri</option>
+                    <option>Kırıkkale</option>
+                    <option>Kırklareli</option>
+                    <option>Kırşehir</option>
+                    <option>Kilis</option>
+                    <option>Kocaeli</option>
+                    <option>Konya</option>
+                    <option>Kütahya</option>
+                    <option>Malatya</option>
+                    <option>Manisa</option>
+                    <option>Mardin</option>
+                    <option>Mersin</option>
+                    <option>Muğla</option>
+                    <option>Muş</option>
+                    <option>Nevşehir</option>
+                    <option>Niğde</option>
+                    <option>Ordu</option>
+                    <option>Osmaniye</option>
+                    <option>Rize</option>
+                    <option>Sakarya</option>
+                    <option>Samsun</option>
+                    <option>Siirt</option>
+                    <option>Sinop</option>
+                    <option>Sivas</option>
+                    <option>Şanlıurfa</option>
+                    <option>Şırnak</option>
+                    <option>Tekirdağ</option>
+                    <option>Tokat</option>
+                    <option>Trabzon</option>
+                    <option>Tunceli</option>
+                    <option>Uşak</option>
+                    <option>Van</option>
+                    <option>Yalova</option>
+                    <option>Yozgat</option>
+                    <option>Zonguldak</option>
+                </select>
+                <p class="field-error" id="nereden-hata"></p>
+              </div>
+              <div class="field">
+                <label for="nereye">Nereye (il) <span class="req" aria-hidden="true">*</span></label>
+                <select id="nereye" name="nereye" required aria-describedby="nereye-hata">
+                  <option value="">İl seçin</option>
+                    <option>Adana</option>
+                    <option>Adıyaman</option>
+                    <option>Afyonkarahisar</option>
+                    <option>Ağrı</option>
+                    <option>Aksaray</option>
+                    <option>Amasya</option>
+                    <option>Ankara</option>
+                    <option>Antalya</option>
+                    <option>Ardahan</option>
+                    <option>Artvin</option>
+                    <option>Aydın</option>
+                    <option>Balıkesir</option>
+                    <option>Bartın</option>
+                    <option>Batman</option>
+                    <option>Bayburt</option>
+                    <option>Bilecik</option>
+                    <option>Bingöl</option>
+                    <option>Bitlis</option>
+                    <option>Bolu</option>
+                    <option>Burdur</option>
+                    <option>Bursa</option>
+                    <option>Çanakkale</option>
+                    <option>Çankırı</option>
+                    <option>Çorum</option>
+                    <option>Denizli</option>
+                    <option>Diyarbakır</option>
+                    <option>Düzce</option>
+                    <option>Edirne</option>
+                    <option>Elazığ</option>
+                    <option>Erzincan</option>
+                    <option>Erzurum</option>
+                    <option>Eskişehir</option>
+                    <option>Gaziantep</option>
+                    <option>Giresun</option>
+                    <option>Gümüşhane</option>
+                    <option>Hakkari</option>
+                    <option>Hatay</option>
+                    <option>Iğdır</option>
+                    <option>Isparta</option>
+                    <option>İstanbul</option>
+                    <option>İzmir</option>
+                    <option>Kahramanmaraş</option>
+                    <option>Karabük</option>
+                    <option>Karaman</option>
+                    <option>Kars</option>
+                    <option>Kastamonu</option>
+                    <option>Kayseri</option>
+                    <option>Kırıkkale</option>
+                    <option>Kırklareli</option>
+                    <option>Kırşehir</option>
+                    <option>Kilis</option>
+                    <option>Kocaeli</option>
+                    <option>Konya</option>
+                    <option>Kütahya</option>
+                    <option>Malatya</option>
+                    <option>Manisa</option>
+                    <option>Mardin</option>
+                    <option>Mersin</option>
+                    <option>Muğla</option>
+                    <option>Muş</option>
+                    <option>Nevşehir</option>
+                    <option>Niğde</option>
+                    <option>Ordu</option>
+                    <option>Osmaniye</option>
+                    <option>Rize</option>
+                    <option>Sakarya</option>
+                    <option>Samsun</option>
+                    <option>Siirt</option>
+                    <option>Sinop</option>
+                    <option>Sivas</option>
+                    <option>Şanlıurfa</option>
+                    <option>Şırnak</option>
+                    <option>Tekirdağ</option>
+                    <option>Tokat</option>
+                    <option>Trabzon</option>
+                    <option>Tunceli</option>
+                    <option>Uşak</option>
+                    <option>Van</option>
+                    <option>Yalova</option>
+                    <option>Yozgat</option>
+                    <option>Zonguldak</option>
+                </select>
+                <p class="field-error" id="nereye-hata"></p>
+              </div>
+              <div class="field">
+                <label for="tarih">Planlanan taşınma tarihi <span class="req" aria-hidden="true">*</span></label>
+                <input id="tarih" name="tarih" type="date" required aria-describedby="tarih-ipucu tarih-hata">
+                <span class="hint" id="tarih-ipucu">En erken yarın, en geç bir yıl sonrası</span>
+                <p class="field-error" id="tarih-hata"></p>
+              </div>
+              <div class="field">
+                <label for="konut">Konut tipi <span class="req" aria-hidden="true">*</span></label>
+                <select id="konut" name="konut" required aria-describedby="konut-hata">
+                  <option value="">Seçin</option>
+                  <option>Stüdyo / 1+0</option>
+                  <option>1+1</option>
+                  <option>2+1</option>
+                  <option>3+1</option>
+                  <option>4+1</option>
+                  <option>5+1 ve üzeri</option>
+                  <option>Müstakil ev / Villa</option>
+                  <option>Ofis / İşyeri</option>
+                </select>
+                <p class="field-error" id="konut-hata"></p>
+              </div>
+              <div class="field">
+                <label for="kat">Bulunduğu kat <span class="req" aria-hidden="true">*</span></label>
+                <input id="kat" name="kat" type="number" required min="-2" max="40" step="1" inputmode="numeric" aria-describedby="kat-ipucu kat-hata">
+                <span class="hint" id="kat-ipucu">Giriş kat için 0, bodrum için -1 yazın</span>
+                <p class="field-error" id="kat-hata"></p>
+              </div>
+              <div class="field">
+                <span class="field-label" id="asansor-etiket">Binada asansör var mı? <span class="req" aria-hidden="true">*</span></span>
+                <div class="choice-group" role="radiogroup" aria-labelledby="asansor-etiket" aria-describedby="asansor-hata" id="asansor-grup">
+                  <label class="choice"><input type="radio" name="asansor" value="Var" required> <span>Var</span></label>
+                  <label class="choice"><input type="radio" name="asansor" value="Yok"> <span>Yok</span></label>
+                  <label class="choice"><input type="radio" name="asansor" value="Küçük"> <span>Var ama küçük</span></label>
+                </div>
+                <p class="field-error" id="asansor-hata"></p>
+              </div>
+              <div class="field">
+                <label for="hacim">Tahmini eşya hacmi (m³)</label>
+                <input id="hacim" name="hacim" type="number" min="1" max="300" step="0.5" inputmode="decimal" aria-describedby="hacim-ipucu hacim-hata">
+                <span class="hint" id="hacim-ipucu">Bilmiyorsanız boş bırakın ya da <a href="araclar.html#hesaplayici">hesaplayın</a></span>
+                <p class="field-error" id="hacim-hata"></p>
+              </div>
+              <div class="field">
+                <label for="arac">Düşündüğünüz araç</label>
+                <select id="arac" name="arac">
+                  <option value="">Bilmiyorum, ekspertiz belirlesin</option>
+                    <option value="panelvan">Panelvan (11 m³)</option>
+                    <option value="kamyonet">Kamyonet (18 m³)</option>
+                    <option value="orta-kamyon">Orta Boy Kamyon (30 m³)</option>
+                    <option value="buyuk-kamyon">Büyük Kamyon (45 m³)</option>
+                    <option value="tir">Tır (Dorse) (90 m³)</option>
+                </select>
+              </div>
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend><span class="step-no">3</span> Hizmetler ve randevu</legend>
+            <div class="field-grid">
+              <div class="field field--full">
+                <span class="field-label" id="hizmet-etiket">İstediğiniz ek hizmetler</span>
+                <div class="choice-group" role="group" aria-labelledby="hizmet-etiket">
+                  <label class="choice"><input type="checkbox" name="hizmet[]" value="Paketleme"> <span>Paketleme</span></label>
+                  <label class="choice"><input type="checkbox" name="hizmet[]" value="Demontaj ve montaj"> <span>Demontaj ve montaj</span></label>
+                  <label class="choice"><input type="checkbox" name="hizmet[]" value="Mobil asansör"> <span>Mobil asansör</span></label>
+                  <label class="choice"><input type="checkbox" name="hizmet[]" value="Sigorta"> <span>Nakliyat sigortası</span></label>
+                  <label class="choice"><input type="checkbox" name="hizmet[]" value="Depolama"> <span>Geçici depolama</span></label>
+                </div>
+              </div>
+              <div class="field">
+                <span class="field-label" id="tur-etiket">Ekspertiz türü <span class="req" aria-hidden="true">*</span></span>
+                <div class="choice-group" role="radiogroup" aria-labelledby="tur-etiket" aria-describedby="tur-hata" id="tur-grup">
+                  <label class="choice"><input type="radio" name="tur" value="Yerinde" required> <span>Yerinde</span></label>
+                  <label class="choice"><input type="radio" name="tur" value="Görüntülü görüşme"> <span>Görüntülü</span></label>
+                </div>
+                <p class="field-error" id="tur-hata"></p>
+              </div>
+              <div class="field">
+                <label for="zaman">Size uygun zaman <span class="req" aria-hidden="true">*</span></label>
+                <select id="zaman" name="zaman" required aria-describedby="zaman-hata">
+                  <option value="">Seçin</option>
+                  <option>Hafta içi 09:00–12:00</option>
+                  <option>Hafta içi 12:00–17:00</option>
+                  <option>Hafta içi 17:00–20:00</option>
+                  <option>Cumartesi</option>
+                </select>
+                <p class="field-error" id="zaman-hata"></p>
+              </div>
+              <div class="field field--full">
+                <label for="not">Eklemek istedikleriniz</label>
+                <textarea id="not" name="not" maxlength="500" rows="4" placeholder="Örneğin: piyano var, sokak dar, kamyon bina önüne yanaşamıyor…" aria-describedby="not-sayac"></textarea>
+                <span class="counter" id="not-sayac" aria-live="polite">0 / 500</span>
+              </div>
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend><span class="step-no">4</span> Onay</legend>
+            <div class="field">
+              <label class="consent">
+                <input id="kvkk" name="kvkk" type="checkbox" required aria-describedby="kvkk-hata">
+                <span>Bilgilerimin yalnızca ekspertiz randevusu için kullanılacağını okudum ve onaylıyorum. <span class="req" aria-hidden="true">*</span></span>
+              </label>
+              <p class="field-error" id="kvkk-hata"></p>
+            </div>
+          </fieldset>
+
+          <div class="form-actions">
+            <span class="draft-status" id="taslak-durum" aria-live="polite"></span>
+            <div class="btn-row">
+              <button class="btn" type="reset" id="formu-temizle">Formu temizle</button>
+              <button class="btn btn--primary" type="submit">Talebi gönder <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+            </div>
+          </div>
+        </form>
+
+        <section class="confirmation" id="onay" aria-labelledby="onay-baslik" tabindex="-1" hidden>
+          <div class="confirmation-head">
+            <span class="confirmation-check" aria-hidden="true">✓</span>
+            <div>
+              <h2 id="onay-baslik">Talebiniz oluşturuldu</h2>
+              <p class="muted">Talep numaranız: <span class="ticket-no" id="talep-no"></span></p>
+            </div>
+          </div>
+          <p>Bu bir okul projesidir: talep bir sunucuya gönderilmez, yalnızca bu tarayıcıda saklanır. Gerçek bir hizmette uzman, seçtiğiniz zaman aralığında sizi arardı.</p>
+          <dl class="summary-list" id="talep-ozeti"></dl>
+          <div class="btn-row">
+            <button class="btn" type="button" id="onay-yazdir">Özeti yazdır</button>
+            <button class="btn btn--primary" type="button" id="yeni-talep">Yeni talep oluştur</button>
+          </div>
+        </section>
+      </div>
+
+      <aside class="form-aside no-print" aria-label="Ekspertiz hakkında">
+        <section class="tip">
+          <div>
+            <h2>Ekspertizde neler olur?</h2>
+            <ol>
+              <li>Uzman odaları tek tek gezer.</li>
+              <li>Eşya hacmini m³ olarak çıkarır.</li>
+              <li>Kat, asansör ve bina önünü kontrol eder.</li>
+              <li>Size uygun aracı ve ekibi önerir.</li>
+              <li>Yazılı teklif hazırlanır.</li>
+            </ol>
+          </div>
+        </section>
+        <section class="tip">
+          <div>
+            <h2>Taslağınız kaybolmaz</h2>
+            <p>Yazdıklarınız siz yazarken bu tarayıcıda taslak olarak saklanır. Sayfayı kapatsanız da kaldığınız yerden devam edersiniz.</p>
+          </div>
+        </section>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <section aria-labelledby="footer-hakkinda">
+          <p class="footer-brand">Yuva<b>port</b></p>
+          <h2 id="footer-hakkinda" class="visually-hidden">Site hakkında</h2>
+          <p>Taşınmadan önce doğru aracı, doğru aşamaları ve doğru soruları öğrenin. Yuvaport bir bilgilendirme sitesidir; gerçek bir nakliyat firması değildir.</p>
+        </section>
+
+        <nav aria-labelledby="footer-sayfalar">
+          <h2 id="footer-sayfalar">Sayfalar</h2>
+          <ul>
+            <li><a href="index.html">Ana Sayfa</a></li>
+            <li><a href="araclar.html">Araçlar ve Kapasite</a></li>
+            <li><a href="asamalar.html">Taşıma Aşamaları</a></li>
+            <li><a href="ekspertiz.html">Ekspertiz Talebi</a></li>
+            <li><a href="sss.html">SSS ve İletişim</a></li>
+          </ul>
+        </nav>
+
+        <section aria-labelledby="footer-iletisim">
+          <h2 id="footer-iletisim">İletişim</h2>
+          <address>
+            Yuvaport Bilgi Masası (kurgusal)<br>
+            Örnek Mahallesi, Taşıma Sokak No: 1<br>
+            Türkiye<br>
+            <a href="mailto:bilgi@yuvaport.example">bilgi@yuvaport.example</a>
+          </address>
+        </section>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <time datetime="2026">2026</time> Yuvaport · Web Tasarımı dersi projesi · Hazırlayan: Yakup Turhan</p>
+        <p><a href="#icerik">Sayfanın başına dön ↑</a></p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
