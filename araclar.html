@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Araçlar ve Kapasite | Yuvaport</title>
+  <meta name="description" content="Panelvandan tıra beş taşıma aracının kasa ölçüsü, hacmi ve taşıma kapasitesi; eşyanıza uygun aracı bulan hacim hesaplayıcı.">
+  <meta name="author" content="Yakup Turhan">
+  <meta name="theme-color" content="#1b2231">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&amp;display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/theme.js"></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/hesaplayici.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#icerik">İçeriğe geç</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Yuvaport ana sayfa">
+        <svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true" focusable="false">
+          <rect x="5" y="18" width="38" height="26" rx="4" fill="#b98a52" stroke="currentColor" stroke-width="3"/>
+          <path d="M3 20 24 5l21 15" fill="none" stroke="#f2622e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M18 18v10h12V18" fill="#e7d2b2" stroke="currentColor" stroke-width="3"/>
+        </svg>
+        <span class="brand-text">
+          <span class="brand-name">Yuva<b>port</b></span>
+          <span class="brand-tag">Evden eve bilgi merkezi</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" id="site-nav" aria-label="Ana menü">
+        <ul>
+          <li><a href="index.html">Ana Sayfa</a></li>
+          <li><a href="araclar.html" aria-current="page">Araçlar ve Kapasite</a></li>
+          <li><a href="asamalar.html">Taşıma Aşamaları</a></li>
+          <li><a href="sss.html">SSS ve İletişim</a></li>
+          <li><a class="nav-cta" href="ekspertiz.html">Ekspertiz Talebi</a></li>
+        </ul>
+      </nav>
+
+      <button class="icon-btn theme-toggle" type="button" aria-pressed="false" aria-label="Koyu temayı aç">
+        <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+      <button class="icon-btn nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menüyü aç">
+        <span class="nav-toggle-bars"></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="icerik" tabindex="-1">
+    <section class="page-hero" aria-labelledby="sayfa-baslik">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Konum">
+          <ol>
+            <li><a href="index.html">Ana Sayfa</a></li>
+            <li><span aria-current="page">Araçlar ve Kapasite</span></li>
+          </ol>
+        </nav>
+        <p class="label">Koli #02 · Araçlar</p>
+        <h1 id="sayfa-baslik">Hangi araç ne kadar taşır?</h1>
+        <p class="lead">Evden eve taşımacılıkta kullanılan beş araç tipinin kasa ölçüsünü, hacmini ve taşıma kapasitesini karşılaştırın; ardından kendi eşyanızla hesaplayın.</p>
+      </div>
+    </section>
+
+    <section class="container" aria-labelledby="tablo-baslik">
+      <h2 id="tablo-baslik" class="visually-hidden">Araç kapasite tablosu</h2>
+      <div class="table-wrap reveal" tabindex="0">
+        <table class="data-table data-table--cards" id="arac-tablosu">
+          <caption id="tablo1">Tablo 1. Taşıma araçlarının yaklaşık kapasiteleri <span>Satıra gelin; hesaplayıcı kullanıldığında önerilen araç burada işaretlenir.</span></caption>
+          <thead>
+            <tr>
+              <th scope="col">Araç tipi</th>
+              <th scope="col">Kasa (U×G×Y)</th>
+              <th scope="col">Hacim</th>
+              <th scope="col">Taşıma kapasitesi</th>
+              <th scope="col">Uygun konut</th>
+              <th scope="col">Ekip</th>
+            </tr>
+          </thead>
+          <tbody>
+              <tr id="arac-panelvan" data-arac="panelvan" data-ad="Panelvan" data-hacim="11" data-ekip="2 kişi">
+                <th scope="row">Panelvan <span class="chip chip--tape badge-recommended">Önerilen</span><small>Küçük kapalı kasa</small></th>
+                <td data-label="Kasa (U×G×Y)" class="num">3,4 × 1,7 × 1,9 m</td>
+                <td data-label="Hacim" class="num">11 m³</td>
+                <td data-label="Taşıma kapasitesi" class="num">1.200 kg</td>
+                <td data-label="Uygun konut">Stüdyo, 1+0, öğrenci odası</td>
+                <td data-label="Ekip">2 kişi</td>
+              </tr>
+              <tr id="arac-kamyonet" data-arac="kamyonet" data-ad="Kamyonet" data-hacim="18" data-ekip="2–3 kişi">
+                <th scope="row">Kamyonet <span class="chip chip--tape badge-recommended">Önerilen</span><small>Kapalı kasa</small></th>
+                <td data-label="Kasa (U×G×Y)" class="num">4,2 × 2,0 × 2,1 m</td>
+                <td data-label="Hacim" class="num">18 m³</td>
+                <td data-label="Taşıma kapasitesi" class="num">3.000 kg</td>
+                <td data-label="Uygun konut">1+1, küçük 2+1</td>
+                <td data-label="Ekip">2–3 kişi</td>
+              </tr>
+              <tr id="arac-orta-kamyon" data-arac="orta-kamyon" data-ad="Orta Boy Kamyon" data-hacim="30" data-ekip="3–4 kişi">
+                <th scope="row">Orta Boy Kamyon <span class="chip chip--tape badge-recommended">Önerilen</span><small>7,5 ton sınıfı</small></th>
+                <td data-label="Kasa (U×G×Y)" class="num">5,5 × 2,3 × 2,4 m</td>
+                <td data-label="Hacim" class="num">30 m³</td>
+                <td data-label="Taşıma kapasitesi" class="num">5.000 kg</td>
+                <td data-label="Uygun konut">2+1, küçük 3+1</td>
+                <td data-label="Ekip">3–4 kişi</td>
+              </tr>
+              <tr id="arac-buyuk-kamyon" data-arac="buyuk-kamyon" data-ad="Büyük Kamyon" data-hacim="45" data-ekip="4–5 kişi">
+                <th scope="row">Büyük Kamyon <span class="chip chip--tape badge-recommended">Önerilen</span><small>12 ton sınıfı</small></th>
+                <td data-label="Kasa (U×G×Y)" class="num">7,0 × 2,45 × 2,6 m</td>
+                <td data-label="Hacim" class="num">45 m³</td>
+                <td data-label="Taşıma kapasitesi" class="num">8.000 kg</td>
+                <td data-label="Uygun konut">3+1, 4+1</td>
+                <td data-label="Ekip">4–5 kişi</td>
+              </tr>
+              <tr id="arac-tir" data-arac="tir" data-ad="Tır (Dorse)" data-hacim="90" data-ekip="6+ kişi">
+                <th scope="row">Tır (Dorse) <span class="chip chip--tape badge-recommended">Önerilen</span><small>13,6 m dorse</small></th>
+                <td data-label="Kasa (U×G×Y)" class="num">13,6 × 2,45 × 2,7 m</td>
+                <td data-label="Hacim" class="num">90 m³</td>
+                <td data-label="Taşıma kapasitesi" class="num">24.000 kg</td>
+                <td data-label="Uygun konut">Villa, ofis, şehirler arası toplu</td>
+                <td data-label="Ekip">6+ kişi</td>
+              </tr>
+          </tbody>
+          <tfoot>
+            <tr>
+              <td colspan="6">Değerler sektörde yaygın ölçülere dayanan yaklaşık değerlerdir. Kesin araç ve ekip sayısı ekspertizde belirlenir.</td>
+            </tr>
+          </tfoot>
+        </table>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="ek-baslik">
+      <div class="container split">
+        <figure class="bar-chart reveal">
+          <figcaption>Şekil 2. Araçların hacim karşılaştırması (m³)</figcaption>
+          <dl>
+            <dt>Panelvan</dt>
+            <dd><span class="bar bar--panelvan">11 m³</span></dd>
+            <dt>Kamyonet</dt>
+            <dd><span class="bar bar--kamyonet">18 m³</span></dd>
+            <dt>Orta Boy Kamyon</dt>
+            <dd><span class="bar bar--orta">30 m³</span></dd>
+            <dt>Büyük Kamyon</dt>
+            <dd><span class="bar bar--buyuk">45 m³</span></dd>
+            <dt>Tır (Dorse)</dt>
+            <dd><span class="bar bar--tir">90 m³</span></dd>
+          </dl>
+        </figure>
+        <div class="reveal">
+          <h2 id="ek-baslik">Araçla birlikte gelen ekipmanlar</h2>
+          <ul class="feature-list">
+            <li><span><strong>Mobil (dış cephe) asansör</strong> Asansörsüz ya da dar merdivenli binalarda eşyayı pencereden indirir.</span></li>
+            <li><span><strong>Battaniye ve köşe koruyucu</strong> Mobilyaların yüzeyini taşıma sırasında çizilmekten korur.</span></li>
+            <li><span><strong>Streç film ve balonlu naylon</strong> Kırılacak ve parlak yüzeyli eşyalar için ikinci kat koruma.</span></li>
+            <li><span><strong>Yük sabitleme kayışı</strong> Eşyaların yolda kaymasını ve devrilmesini önler.</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tint" id="hesaplayici" aria-labelledby="hesap-baslik">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="label">Koli #03 · Hesaplayıcı</p>
+          <h2 id="hesap-baslik">Hangi araç bana yeter?</h2>
+          <p class="lead">Eşya adetlerini girin. Toplam hacme %15 boşluk payı eklenir, size yetecek en küçük araç tabloda işaretlenir.</p>
+        </header>
+
+        <p class="notice no-js-only">Hesaplayıcı JavaScript ile çalışır. Tarayıcınızda JavaScript kapalıysa yukarıdaki tablodan “Uygun konut” sütununa bakabilirsiniz.</p>
+
+        <form class="calc" id="hacim-formu" action="ekspertiz.html" method="get">
+          <fieldset class="calc-items">
+            <legend>Eşyalarınız</legend>
+            <div class="preset-row">
+              <span id="hazir-etiket">Hazır doldur:</span>
+              <button class="btn btn--small" type="button" data-preset="1+1" aria-describedby="hazir-etiket">1+1</button>
+              <button class="btn btn--small" type="button" data-preset="2+1" aria-describedby="hazir-etiket">2+1</button>
+              <button class="btn btn--small" type="button" data-preset="3+1" aria-describedby="hazir-etiket">3+1</button>
+              <button class="btn btn--small" type="button" data-preset="4+1" aria-describedby="hazir-etiket">4+1</button>
+              <button class="btn btn--small" type="reset">Sıfırla</button>
+            </div>
+            <ul class="item-grid">
+              <li>
+                <label for="k-koltuk">Koltuk takımı<small>3+3+1 · 3,5 m³</small></label>
+                <span class="stepper">
+                  <input id="k-koltuk" type="number" inputmode="numeric" min="0" max="200" step="1" value="0" data-hacim="3.5">
+                </span>
+              </li>
+              <li>
+                <label for="k-yatak">Çift kişilik yatak<small>baza + başlık · 2,0 m³</small></label>
+                <span class="stepper">
+                  <input id="k-yatak" type="number" inputmode="numeric" min="0" max="200" step="1" value="0" data-hacim="2.0">
+                </span>
+              </li>
+              <li>
+                <label for="k-gardirop">Gardırop<small>3 kapaklı · 2,0 m³</small></label>
+                <span class="stepper">
+                  <input id="k-gardirop" type="number" inputmode="numeric" min="0" max="200" step="1" value="0" data-hacim="2.0">
+                </span>
+              </li>
+              <li>
+                <label for="k-masa">Yemek masası<small>+ 6 sandalye · 2,0 m³</small></label>
+                <span class="stepper">
+                  <input id="k-masa" type="number" inputmode="numeric" min="0" max="200" step="1" value="0" data-hacim="2.0">
+                </span>
+              </li>
+              <li>
+                <label for="k-buzdolabi">Buzdolabı<small>büyük boy · 1,0 m³</small></label>
+                <span class="stepper">
+                  <input id="k-buzdolabi" type="number" inputmode="numeric" min="0" max="200" step="1" value="0" data-hacim="1.0">
+                </span>
+              </li>
+              <li>
+                <label for="k-camasir">Çamaşır makinesi<small>0,5 m³</small></label>
+                <span class="stepper">
+                  <input id="k-camasir" type="number" inputmode="numeric" min="0" max="200" step="1" value="0" data-hacim="0.5">
+                </span>
+              </li>
+              <li>
+                <label for="k-bulasik">Bulaşık makinesi<small>0,5 m³</small></label>
+                <span class="stepper">
+                  <input id="k-bulasik" type="number" inputmode="numeric" min="0" max="200" step="1" value="0" data-hacim="0.5">
+                </span>
+              </li>
+              <li>
+                <label for="k-tv">TV ünitesi<small>1,0 m³</small></label>
+                <span class="stepper">
+                  <input id="k-tv" type="number" inputmode="numeric" min="0" max="200" step="1" value="0" data-hacim="1.0">
+                </span>
+              </li>
+              <li>
+                <label for="k-kitaplik">Kitaplık<small>1,0 m³</small></label>
+                <span class="stepper">
+                  <input id="k-kitaplik" type="number" inputmode="numeric" min="0" max="200" step="1" value="0" data-hacim="1.0">
+                </span>
+              </li>
+              <li>
+                <label for="k-tekyatak">Tek kişilik yatak<small>çocuk / misafir odası · 1,5 m³</small></label>
+                <span class="stepper">
+                  <input id="k-tekyatak" type="number" inputmode="numeric" min="0" max="200" step="1" value="0" data-hacim="1.5">
+                </span>
+              </li>
+              <li>
+                <label for="k-hali">Halı<small>rulo halinde · 0,2 m³</small></label>
+                <span class="stepper">
+                  <input id="k-hali" type="number" inputmode="numeric" min="0" max="200" step="1" value="0" data-hacim="0.2">
+                </span>
+              </li>
+              <li>
+                <label for="k-koli">Standart koli<small>50 × 40 × 40 cm · 0,08 m³</small></label>
+                <span class="stepper">
+                  <input id="k-koli" type="number" inputmode="numeric" min="0" max="200" step="1" value="0" data-hacim="0.08">
+                </span>
+              </li>
+            </ul>
+          </fieldset>
+
+          <section class="calc-result" aria-labelledby="sonuc-baslik">
+            <h3 id="sonuc-baslik">Sonuç</h3>
+            <p aria-live="polite">
+              <output class="calc-total" id="toplam-hacim" for="hacim-formu">0 <small>m³</small></output>
+            </p>
+            <p class="calc-note">Eşya hacmi + %15 boşluk payı</p>
+            <span class="calc-vehicle" id="onerilen-arac" aria-live="polite">Eşya ekleyin</span>
+            <meter class="calc-meter" id="doluluk" min="0" max="100" low="60" high="90" optimum="75" value="0" aria-label="Önerilen aracın doluluk oranı">%0</meter>
+            <dl class="calc-meta">
+              <div>
+                <dt>Doluluk</dt>
+                <dd id="doluluk-yazi">%0</dd>
+              </div>
+              <div>
+                <dt>Ekip</dt>
+                <dd id="ekip-yazi">—</dd>
+              </div>
+              <div>
+                <dt>Koli karşılığı</dt>
+                <dd id="koli-yazi">0 koli</dd>
+              </div>
+              <div>
+                <dt>Tahmini yükleme</dt>
+                <dd id="sure-yazi">—</dd>
+              </div>
+            </dl>
+            <input type="hidden" name="hacim" id="gizli-hacim" value="">
+            <input type="hidden" name="arac" id="gizli-arac" value="">
+            <button class="btn btn--primary" type="submit">Bu sonuçla ekspertiz iste <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          </section>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <section aria-labelledby="footer-hakkinda">
+          <p class="footer-brand">Yuva<b>port</b></p>
+          <h2 id="footer-hakkinda" class="visually-hidden">Site hakkında</h2>
+          <p>Taşınmadan önce doğru aracı, doğru aşamaları ve doğru soruları öğrenin. Yuvaport bir bilgilendirme sitesidir; gerçek bir nakliyat firması değildir.</p>
+        </section>
+
+        <nav aria-labelledby="footer-sayfalar">
+          <h2 id="footer-sayfalar">Sayfalar</h2>
+          <ul>
+            <li><a href="index.html">Ana Sayfa</a></li>
+            <li><a href="araclar.html">Araçlar ve Kapasite</a></li>
+            <li><a href="asamalar.html">Taşıma Aşamaları</a></li>
+            <li><a href="ekspertiz.html">Ekspertiz Talebi</a></li>
+            <li><a href="sss.html">SSS ve İletişim</a></li>
+          </ul>
+        </nav>
+
+        <section aria-labelledby="footer-iletisim">
+          <h2 id="footer-iletisim">İletişim</h2>
+          <address>
+            Yuvaport Bilgi Masası (kurgusal)<br>
+            Örnek Mahallesi, Taşıma Sokak No: 1<br>
+            Türkiye<br>
+            <a href="mailto:bilgi@yuvaport.example">bilgi@yuvaport.example</a>
+          </address>
+        </section>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <time datetime="2026">2026</time> Yuvaport · Web Tasarımı dersi projesi · Hazırlayan: Yakup Turhan</p>
+        <p><a href="#icerik">Sayfanın başına dön ↑</a></p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
